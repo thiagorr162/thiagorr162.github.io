@@ -8,6 +8,8 @@ nav_order: 6
 ---
 
 ## 2026
+- **70ª RBras, UNICAMP** — Campinas, SP  
+  _Métodos de Newton Funcionais para Aprendizado de Operadores_ · Nov 25, 2026 · [Slides](../assets/presentations/operator_learning-short.pdf)
 
 - **Seminário de Ciência de Dados, Insper** — São Paulo, SP  
   _Functional Newton Methods for Operator Learning_ · Nov 5, 2026 · [Slides](../assets/presentations/how_math_ai.pdf)
