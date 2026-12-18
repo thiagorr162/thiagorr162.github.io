@@ -8,6 +8,10 @@ nav_order: 6
 ---
 
 ## 2026
+
+- **2026 IMS International Conference on Statistics and Data Science (ICSDS)** — Split, Croatia  
+  _Functional Newton Methods for Operator Learning — and how we use it for uncertainty quantification_ · Dec 15–18, 2026 · [Slides](../assets/presentations/icsds.pdf) | [Event website](https://sites.google.com/view/ims-icsds2026)
+
 - **70ª RBras, UNICAMP** — Campinas, SP  
   _Métodos de Newton Funcionais para Aprendizado de Operadores_ · Nov 25, 2026 · [Slides](../assets/presentations/operator_learning-short.pdf)
 
